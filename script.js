@@ -68,6 +68,6 @@ function initSlider(wrapId, clipId, dividerId) {
 
 // Add or remove lines here for each slider
 initSlider('sliderWrap',  'clipPanel',  'divider');
-initSlider('sliderWrap2', 'clipPanel2', 'divider2');
+//initSlider('sliderWrap2', 'clipPanel2', 'divider2');
 // initSlider('sliderWrap3', 'clipPanel3', 'divider3');
 }());
